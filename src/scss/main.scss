@@ -35,6 +35,7 @@
 @use "./components/bookkeeping";
 @use "./components/marketing-adv";
 @use "./components/staff-training";
+@use "./components/document-attestation";
 @use "./components/info";
 @use "./components/page-404";
 @use "./mixins/burger";
@@ -71,5 +72,6 @@
 @use "./components/media/bookkeeping" as bookkeeping2;
 @use "./components/media/marketing-adv" as marketingAdv2;
 @use "./components/media/staff-training" as staffTraining2;
+@use "./components/media/document-attestation" as documentAttestation2;
 @use "./components/media/info" as info2;
 @use "./components/media/page-404" as page-4042;
