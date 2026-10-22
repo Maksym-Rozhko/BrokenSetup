@@ -80,3 +80,29 @@ new Swiper('.swiper.what-we-do-slider', {
     type: 'fraction',
   },
 });
+
+new Swiper('.swiper.services-slider-block', {
+  slidesPerView: 3,
+  speed: 1000,
+  spaceBetween: 40,
+
+  navigation: {
+    nextEl: '.services-slider-block__btn.swiper-button-next',
+    prevEl: '.services-slider-block__btn.swiper-button-prev',
+  },
+
+  breakpoints: {
+    320: {
+        slidesPerView: 1.1,
+        spaceBetween: 16
+    },
+    768: {
+        slidesPerView: 2,
+        spaceBetween: 20
+    },
+    1280: {
+        slidesPerView: 3,
+        spaceBetween: 40
+    }
+  }
+});

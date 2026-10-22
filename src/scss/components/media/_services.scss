@@ -1,0 +1,221 @@
+@use "../../mixins/breakpoint";
+@use "../../mixins/mini";
+
+@media (max-width: 1920px) {
+    .page-services {
+        .ready-banner {
+            &--order {
+                padding-top: 80px;
+
+                .ready-banner {
+                    &__container {
+                        padding: 82px 100px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint.big-desktop {
+    .page-services {
+        .main-screen {
+            background-image: url('../images/services/main-screen/desktop.jpg');
+        }
+
+        .design {
+            .content {
+                max-width: 600px;
+            }
+        }
+
+        .ready-banner {
+            &--order {
+                .ready-banner {
+                    &__container {
+                        &::before {
+                            left: -100px;
+                        }
+                    }
+                }
+
+                .content-wrap {
+                    max-width: 606px;
+
+                    p {
+                        max-width: inherit;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint.small-desktop {
+    .page-services {
+        .main-screen {
+            background-position: center right 30%;
+        }
+
+        .design {
+            .section-title {
+                margin-top: 0;
+            }
+
+            .content {
+                max-width: 550px;
+            }
+        }
+
+        .ready-banner {
+            &--order {
+                .ready-banner {
+                    &__container {
+                        &::before {
+                            left: -50px;
+                            background-position: center right;
+                            background-size: cover;
+                        }
+                    }
+                }
+
+                .btn-main {
+                    min-width: 322px;
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint.tablet {
+    .page-services {
+        .main-screen {
+            background-image: url('../images/services/main-screen/mobile.jpg');
+            background-position: center bottom;
+        }
+
+        .ready-banner {
+            &--order {
+                .ready-banner {
+                    &__container {
+                        &::before {
+                            content: none;
+                        }
+                    }
+                }
+
+                .title,
+                .content-wrap {
+                    max-width: inherit;
+                }
+
+                .btn-main {
+                    margin-left: auto;
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint.small-tablet {
+    .page-services {
+        .design {
+            img {
+                border-radius: 12px;
+            }
+        }
+
+        .services-slider {
+            padding-bottom: 60px;
+
+            &__top {
+                margin-bottom: 30px;
+            }
+
+            &-block {
+                overflow: visible;
+
+                .item {
+                    padding: 30px;
+                    min-height: inherit;
+                    border-radius: 24px;
+
+                    .icon {
+                        width: 60px;
+                        height: 60px;
+                    }
+
+                    h3 {
+                        margin-top: 24px;
+                        font-size: 18px;
+                    }
+
+                    p {
+                        font-size: 16px;
+                        margin-bottom: 30px;
+                        line-height: 150%;
+                    }
+
+                    a {
+                        font-size: 18px;
+                        line-height: 117%;
+                    }
+                }
+
+                &__controls {
+                    margin-top: 30px;
+                }
+            }
+        }
+
+        .ready-banner {
+            &--order {
+                padding-top: 0;
+
+                .ready-banner {
+                    &__container {
+                        gap: 10px;
+                        padding: 40px 20px;
+                    }
+                }
+
+                p {
+                    margin-bottom: 24px;
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint.mobile {
+    .page-services {
+        .main-screen {
+            min-height: 720px;
+        }
+
+        .design {
+            img {
+                min-height: 290px;
+            }
+        }
+
+        .ready-banner {
+            &--order {
+                p {
+                    font-size: 16px;
+                }
+
+                .btn-main {
+                    padding: 16px 25px;
+                    max-width: inherit;
+                    min-width: fit-content;
+                    justify-content: center;
+
+                    .icon {
+                        display: none;
+                    }
+                }
+            }
+        }
+    }
+}
