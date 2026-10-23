@@ -1,0 +1,92 @@
+@use "../../mixins/breakpoint";
+@use "../../mixins/mini";
+
+@media (max-width: 1920px) {
+    .page-solutions {
+        .ready-banner {
+            &--order {
+                .title {
+                    font-size: 60px;
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint.big-desktop {
+    .page-solutions {
+        .main-screen {
+            background-image: none;
+
+            .title {
+                font-size: 40px;
+            }
+        }
+    }
+}
+
+@include breakpoint.small-desktop {
+    .page-solutions {
+
+    }
+}
+
+@include breakpoint.tablet {
+    .page-solutions {
+        .ready-banner {
+            &--order {
+                .title {
+                    font-size: 40px;
+                    max-width: 560px;
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint.small-tablet {
+    .page-solutions {
+        .main-screen {
+            .title {
+                font-size: 36px;
+            }
+        }
+
+        .ready-banner {
+            &--order {
+                .title {
+                    font-size: 36px;
+                    max-width: 460px;
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint.mobile {
+    .page-solutions {
+        .main-screen {
+            .title {
+                font-size: 30px;
+
+                br {
+                    display: none;
+                }
+            }
+
+            img {
+                border-radius: 12px;
+                min-height: 224px;
+            }
+        }
+
+        .ready-banner {
+            &--order {
+                .title {
+                    font-size: 30px;
+                    max-width: inherit;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,18 @@
+@use "../mixins/mini";
+@use "../mixins/content";
+
+.page-solutions {
+    .main-screen {
+        background-image: none;
+
+        .text {
+            max-width: 1080px;
+        }
+    }
+
+    .design {
+        .btn-main {
+            padding-inline: 24px;
+        }
+    }
+}
