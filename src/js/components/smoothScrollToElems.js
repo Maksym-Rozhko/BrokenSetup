@@ -22,3 +22,4 @@ const smoothScrollToElems = (links) => {
 
 smoothScrollToElems('.page-services .main-screen a.btn-main');
 smoothScrollToElems('.page-services .design a.btn-main');
+smoothScrollToElems('.page-faqs .main-screen a.btn-main');

@@ -38,6 +38,7 @@
 @use "./components/document-attestation";
 @use "./components/services";
 @use "./components/solutions";
+@use "./components/faqs";
 @use "./components/info";
 @use "./components/page-404";
 @use "./mixins/burger";
@@ -77,5 +78,6 @@
 @use "./components/media/document-attestation" as documentAttestation2;
 @use "./components/media/services" as services2;
 @use "./components/media/solutions" as solutions2;
+@use "./components/media/faqs" as faqs2;
 @use "./components/media/info" as info2;
 @use "./components/media/page-404" as page-4042;

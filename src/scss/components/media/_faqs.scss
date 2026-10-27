@@ -1,0 +1,96 @@
+@use "../../mixins/breakpoint";
+@use "../../mixins/mini";
+
+@include breakpoint.big-desktop {
+    .page-faqs {
+        .ready-banner {
+            .title {
+                font-size: 48px;
+            }
+
+            p {
+                margin-bottom: 50px;
+            }
+        }
+    }
+}
+
+@include breakpoint.small-desktop {
+    .page-faqs {
+        .ready-banner {
+            padding-block: 100px;
+
+            .title {
+                font-size: 40px;
+            }
+        }
+
+        .tips {
+            padding-top: 100px;
+
+            .tricks {
+                &__title {
+                    padding-right: 40px;
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint.small-tablet {
+    .page-faqs {
+        .ready-banner {
+            padding-block: 80px;
+
+            p {
+                max-width: inherit;
+            }
+        }
+
+        .tips {
+            padding-top: 90px;
+            padding-bottom: 60px;
+        }
+    }
+}
+
+@include breakpoint.mobile {
+    .page-faqs {
+        .main-screen {
+            img {
+                border-radius: 12px;
+                min-height: 224px;
+            }
+        }
+
+        .ready-banner {
+            padding-top: 45px;
+            padding-bottom: 60px;
+
+            .title {
+                font-size: 30px;
+                letter-spacing: -0.04em;
+            }
+
+            p {
+                margin-bottom: 30px;
+                font-size: 16px;
+                color: rgba(255, 255, 255, 0.9);
+            }
+        }
+
+        .tips {
+            padding-top: 40px;
+
+            .tricks {
+                &__title {
+                    max-width: inherit;
+                }
+            }
+
+            .btn-main {
+                font-size: 18px;
+            }
+        }
+    }
+}
