@@ -374,6 +374,13 @@
         margin-inline: auto;
         margin-top: 50px;
     }
+
+    .btn-see-all {
+        @include content.btn-main;
+        max-width: 240px;
+        margin-inline: auto;
+        margin-top: 50px;
+    }
 }
 
 .ready {
