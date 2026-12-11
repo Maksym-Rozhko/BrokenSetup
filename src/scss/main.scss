@@ -36,6 +36,7 @@
 @use "./components/marketing-adv";
 @use "./components/staff-training";
 @use "./components/document-attestation";
+@use "./components/lead-generation";
 @use "./components/services";
 @use "./components/solutions";
 @use "./components/faqs";
@@ -78,6 +79,7 @@
 @use "./components/media/marketing-adv" as marketingAdv2;
 @use "./components/media/staff-training" as staffTraining2;
 @use "./components/media/document-attestation" as documentAttestation2;
+@use "./components/media/lead-generation" as leadGeneration2;
 @use "./components/media/services" as services2;
 @use "./components/media/solutions" as solutions2;
 @use "./components/media/faqs" as faqs2;
