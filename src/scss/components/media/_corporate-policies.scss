@@ -1,0 +1,360 @@
+@use "../../mixins/breakpoint";
+@use "../../mixins/mini";
+
+@media (max-width: 1920px) {
+    .page-corporate-policies {
+
+    }
+}
+
+@media (max-width: 1730px) {
+    .page-corporate-policies {
+        .architecture {
+            &--blocks {
+                .item-wrap {
+                    &::before {
+                        width: 741px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint.big-desktop {
+    .page-corporate-policies {
+        .main-screen {
+            background-image: url('../images/corporate-policies/main-screen/desktop.jpg');
+        }
+
+        .why-choose {
+            .section-text {
+                margin-bottom: 40px;
+            }
+
+            &__container {
+                gap: 30px;
+            }
+
+            .item {
+                min-height: 300px;
+
+                .icon {
+                    width: 80px;
+                    height: 80px;
+
+                    img {
+                        width: 40px;
+                        height: 40px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint.small-desktop {
+    .page-corporate-policies {
+        .architecture {
+            &--blocks {
+                max-width: 880px;
+
+                .item {
+                    h3 {
+                        font-size: 22px;
+                    }
+                }
+
+                .item-wrap {
+                    gap: 20px;
+
+                    &::before {
+                        width: 601px;
+                    }
+
+                    &::after {
+                        width: 601px;
+                    }
+                }
+            }
+
+            &--without-wrap {
+                .item {
+                    min-height: 66px;
+
+                    h3 {
+                        font-size: 18px;
+                    }
+                }
+            }
+        }
+
+        .why-choose {
+            .section-title {
+                margin-block: 12px;
+            }
+
+            &__container {
+                gap: 20px;
+            }
+
+            .item {
+                min-height: 280px;
+
+                .icon {
+                    width: 60px;
+                    height: 60px;
+
+                    img {
+                        width: 30px;
+                        height: 30px;
+                    }
+                }
+
+                p {
+                    br {
+                        display: none;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint.tablet {
+    .page-corporate-policies {
+        .main-screen {
+            background-image: url('../images/corporate-policies/main-screen/mobile.jpg');
+        }
+
+        .architecture {
+            &--blocks {
+                max-width: 680px;
+
+                .item {
+                    h3 {
+                        font-size: 20px;
+                    }
+                }
+
+                .item-wrap {
+                    grid-template-columns: repeat(3, 1fr);
+                    gap: 10px;
+
+                    &::before {
+                        content: "";
+                        width: 461px;
+                    }
+
+                    &::after {
+                        width: 461px;
+                    }
+
+                    .item {
+                        h3 {
+                            @include mini.flex-all-center;
+                            min-height: 60px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint.small-tablet {
+    .page-corporate-policies {
+        .architecture {
+            &--blocks {
+                max-width: 500px;
+
+                .item {
+                    padding: 14px 4px;
+
+                    &:not(:first-child) {
+                        margin-top: 20px;
+
+                        &::before {
+                            top: -21px;
+                            height: 20px;
+                        }
+                    }
+
+                    h3 {
+                        font-size: 18px;
+                    }
+                }
+
+                .item-wrap {
+                    margin-block: 20px;
+
+                    &::after {
+                        bottom: -21px;
+                    }
+
+                    &::before {
+                        width: 341px;
+                    }
+
+                    &::after {
+                        width: 341px;
+                    }
+
+                    .item {
+                        max-width: 100%;
+
+                        &:first-child {
+                            margin-top: 20px;
+
+                            &::before {
+                                top: -21px;
+                                height: 20px;
+                            }
+                        }
+
+                        h3 {
+                            min-height: inherit;
+
+                            &::before {
+                                height: 20px;
+                                bottom: -35px;
+                            }
+
+                            &::after {
+                                bottom: -18px;
+                            }
+                        }
+                    }
+                }
+            }
+
+            &--without-wrap {
+                .item {
+                    &:not(:first-child) {
+                        margin-top: 20px;
+
+                        &::before {
+                            height: 20px;
+                            top: -21px;
+                        }
+                    }
+
+                    h3 {
+                        font-size: 16px;
+                    }
+                }
+            }
+        }
+
+        .why-choose {
+            .item {
+                min-height: 256px;
+                padding: 20px;
+            }
+        }
+
+        .customization {
+            .item {
+                padding: 20px;
+
+                h3 {
+                    font-size: 18px;
+                    margin-top: 20px;
+                    margin-bottom: 10px;
+                    line-height: 150%;
+                    font-weight: 700;
+                }
+
+                p {
+                    margin-bottom: 30px;
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint.mobile {
+    .page-corporate-policies {
+        .design {
+            .section-title {
+                br {
+                    display: none;
+                }
+            }
+        }
+
+        .architecture {
+            &--blocks {
+                max-width: 362px;
+
+                .item {
+                    @include mini.flex-all-center;
+                    min-height: 66px;
+
+                    h3 {
+                        font-size: 16px;
+                        line-height: 120%;
+                    }
+                }
+
+                .item-wrap {
+                    &::before {
+                        width: 248px;
+                    }
+
+                    &::after {
+                        width: 248px;
+                    }
+                }
+            }
+        }
+
+        .why-choose {
+            .section-text {
+                br {
+                    display: none;
+                }
+            }
+
+            &__container {
+                .item {
+                    h3 {
+                        margin-top: 40px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint.small-mobile {
+    .page-corporate-policies {
+        .architecture {
+            &--blocks {
+                max-width: 302px;
+
+                .item {
+                    h3 {
+                        font-size: 15px;
+                    }
+                }
+
+                .item-wrap {
+                    gap: 4px;
+
+                    &::before {
+                        width: 204px;
+                    }
+
+                    &::after {
+                        width: 204px;
+                    }
+
+                    .item {
+                        padding-inline: 2px;
+                    }
+                }
+            }
+        }
+    }
+}

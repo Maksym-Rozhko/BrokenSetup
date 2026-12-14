@@ -1,0 +1,190 @@
+@use "../mixins/mini";
+@use "../mixins/content";
+
+.page-corporate-policies {
+    .main-screen {
+        background-image: url('../images/corporate-policies/main-screen/desktop.jpg');
+    }
+
+    .architecture {
+        &--blocks {
+            max-width: 1080px;
+
+            .item {
+                max-width: 100%;
+                padding: 20px 40px;
+
+                &:first-child {
+                    margin-bottom: 0;
+
+                    &::before {
+                        content: none;
+                    }
+                }
+
+                &--stroke {
+                    h3 {
+                        position: relative;
+
+                        &::before {
+                            content: "";
+                            position: absolute;
+                            background-color: #a4a4ae;
+                            left: 50%;
+                            transform: translateX(-50%);
+                            height: 44px;
+                            width: 1px;
+                            bottom: -64px;
+                        }
+                    }
+                }
+            }
+
+            .item-wrap {
+                margin-block: 44px;
+                gap: 30px;
+
+                &::before {
+                    width: 741px;
+                }
+
+                &::after {
+                    content: "";
+                    position: absolute;
+                    width: 741px;
+                    height: 1px;
+                    background-color: #a4a4ae;
+                    bottom: -44px;
+                    left: 50%;
+                    transform: translateX(-50%);
+                }
+
+                h3 {
+                    position: relative;
+
+                    &::before,
+                    &::after {
+                        content: "";
+                        position: absolute;
+                        background-color: #a4a4ae;
+                        left: 50%;
+                        transform: translateX(-50%);
+                    }
+
+                    &::before {
+                        height: 44px;
+                        width: 1px;
+                        bottom: -64px;
+                    }
+
+                    &::after {
+                        width: 6px;
+                        height: 6px;
+                        bottom: -23px;
+                        border-radius: 50%;
+                    }
+                }
+
+                .item {
+                    max-width: 340px;
+
+                    &:first-child {
+                        &::before {
+                            content: "";
+                        }
+                    }
+
+                    &--middle {
+                        h3 {
+                            &::after {
+                                content: none;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        &--without-wrap {
+            .item {
+                &:first-child {
+                    margin-bottom: 0;
+
+                    &::before {
+                        content: none;
+                    }
+                }
+            }
+        }
+    }
+
+    .why-choose {
+        background-color: transparent;
+
+        .section-title {
+            margin-block: 24px;
+        }
+
+        .section-text {
+            margin-bottom: 50px;
+        }
+
+        &__container {
+            gap: 40px;
+        }
+
+        .item {
+            box-shadow: 0 4px 3px 0 rgba(0, 0, 0, 0.15);
+            background: var(--cs-bg-light-3);
+            min-height: 320px;
+
+            .icon {
+                width: 80px;
+                height: 80px;
+            }
+        }
+    }
+
+    .customization {
+        .section-title {
+            line-height: 120%;
+        }
+
+        &__container {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 56px;
+        }
+
+        .item {
+            border: 1px solid #e9eaeb;
+            display: flex;
+            flex-direction: column;
+
+            &__image {
+                span {
+                    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.05);
+                    background: #d6bbfb;
+                    color: #7f56d9;
+                }
+            }
+
+            &__group {
+                margin-top: auto;
+            }
+        }
+    }
+
+    .decision {
+        &--bg {
+            background-color: transparent;
+        }
+    }
+
+    .process {
+        background-color: var(--cs-bg-light-3);
+
+        &__container {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+}
