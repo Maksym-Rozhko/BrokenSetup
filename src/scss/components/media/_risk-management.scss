@@ -1,0 +1,346 @@
+@use "../../mixins/breakpoint";
+@use "../../mixins/mini";
+
+@media (max-width: 1920px) {
+    .page-risk-management {
+        .main-screen {
+            .text {
+                max-width: 1080px;
+            }
+        }
+
+        .design {
+            .section-text {
+                margin-bottom: 0;
+            }
+        }
+
+        .architecture {
+            &--blocks {
+                .item-wrap {
+                    &::before,
+                    &::after {
+                        max-width: 493px;
+                        width: 100%;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 1730px) {
+    .page-risk-management {
+        .architecture {
+            &--blocks {
+                .item-wrap {
+                    &::before,
+                    &::after {
+                        max-width: 454px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint.big-desktop {
+    .page-risk-management {
+        .main-screen {
+            background-image: url('../images/risk-management/main-screen/desktop.jpg');
+        }
+
+        .architecture {
+            .list-item,
+            .item {
+                h3 {
+                    font-size: 24px;
+                }
+            }
+
+            &--blocks {
+                .item-wrap {
+                    &::before,
+                    &::after {
+                        max-width: 386px;
+                    }
+                }
+            }
+        }
+
+        .why-choose {
+            .section-text {
+                margin-bottom: 40px;
+            }
+
+            &__container {
+                gap: 30px;
+            }
+
+            .item {
+                min-height: 300px;
+
+                .icon {
+                    width: 80px;
+                    height: 80px;
+
+                    img {
+                        width: 40px;
+                        height: 40px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint.small-desktop {
+    .page-risk-management {
+        .architecture {
+            &__wrapper {
+                gap: 20px;
+            }
+
+            .list-item,
+            .item {
+                h3 {
+                    font-size: 18px;
+                }
+            }
+
+            &--blocks {
+                .item {
+                    padding: 20px;
+                }
+
+                .item-wrap {
+                    gap: 16px;
+
+                    &::before,
+                    &::after {
+                        max-width: 377px;
+                    }
+                }
+            }
+        }
+
+        .why-choose {
+            .section-title {
+                margin-block: 12px;
+            }
+
+            &__container {
+                gap: 20px;
+            }
+
+            .item {
+                min-height: 280px;
+
+                .icon {
+                    width: 60px;
+                    height: 60px;
+
+                    img {
+                        width: 30px;
+                        height: 30px;
+                    }
+                }
+
+                p {
+                    br {
+                        display: none;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint.tablet {
+    .page-risk-management {
+        .architecture {
+            &__wrapper {
+                gap: 20px;
+            }
+
+            .list-item,
+            .item {
+                h3 {
+                    font-size: 16px;
+                }
+            }
+
+            &--blocks {
+                .item {
+                    padding: 20px 10px;
+                }
+
+                .item-wrap {
+                    &::before,
+                    &::after {
+                        max-width: 304px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint.small-tablet {
+    .page-risk-management {
+        .main-screen {
+            background-image: url('../images/risk-management/main-screen/mobile.jpg');
+        }
+
+        .design {
+            img {
+                display: block;
+                min-height: 290px;
+            }
+        }
+
+        .challenges {
+            &--dots {
+                .challenges {
+                    &__list {
+                        gap: 20px;
+                    }
+                }
+            }
+        }
+
+        .architecture {
+            .section-title {
+                margin-block: 10px;
+            }
+
+            .section-text {
+                margin-bottom: 30px;
+            }
+
+            &__wrapper {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .list-item {
+                padding-left: 42px;
+
+                &::before {
+                    width: 28px;
+                    height: 28px;
+                }
+            }
+
+            &--blocks {
+                .item-wrap {
+                    .item {
+                        h3 {
+                            &::before {
+                                bottom: -41px;
+                            }
+
+                            &::after {
+                                bottom: -23px;
+                            }
+                        }
+                    }
+                    &::before,
+                    &::after {
+                        max-width: 344px;
+                    }
+                }
+            }
+        }
+
+        .why-choose {
+            .item {
+                min-height: 256px;
+                padding: 20px;
+            }
+        }
+    }
+}
+
+@include breakpoint.mobile {
+    .page-risk-management {
+        .main-screen {
+            .title {
+                br {
+                    display: none;
+                }
+            }
+        }
+
+        .challenges {
+            .section-title {
+                br {
+                    display: none;
+                }
+            }
+        }
+
+        .architecture {
+            .list-item {
+                h3 {
+                    font-size: 18px;
+                }
+            }
+
+            &--blocks {
+                .item-wrap {
+                    .item {
+                        min-height: inherit;
+
+                        h3 {
+                            min-height: 24px;
+                        }
+                    }
+                    &::before,
+                    &::after {
+                        max-width: 250px;
+                    }
+                }
+            }
+        }
+
+        .why-choose {
+            .section-text {
+                br {
+                    display: none;
+                }
+            }
+
+            &__container {
+                .item {
+                    h3 {
+                        margin-top: 40px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint.small-mobile {
+    .page-risk-management {
+        .design {
+            .section-title {
+                br {
+                    display: none;
+                }
+            }
+        }
+
+        .architecture {
+            &--blocks {
+                .item-wrap {
+                    &::before,
+                    &::after {
+                        max-width: 210px;
+                    }
+                }
+            }
+        }
+    }
+}

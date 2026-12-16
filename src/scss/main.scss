@@ -38,6 +38,7 @@
 @use "./components/document-attestation";
 @use "./components/lead-generation";
 @use "./components/corporate-policies";
+@use "./components/risk-management";
 @use "./components/services";
 @use "./components/solutions";
 @use "./components/faqs";
@@ -82,6 +83,7 @@
 @use "./components/media/document-attestation" as documentAttestation2;
 @use "./components/media/lead-generation" as leadGeneration2;
 @use "./components/media/corporate-policies" as corporatePolicies2;
+@use "./components/media/risk-management" as riskManagement2;
 @use "./components/media/services" as services2;
 @use "./components/media/solutions" as solutions2;
 @use "./components/media/faqs" as faqs2;
